@@ -1,19 +1,67 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eraum</title><style>:root{color-scheme:dark}*{box-sizing:border-box}
-body{margin:0;background:#000;color:rgba(255,243,226,.86);font:300 16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-main{max-width:640px;margin:0 auto;padding:56px 22px 80px}
-.brand{font-size:13px;letter-spacing:.24em;color:rgba(255,243,226,.55);text-decoration:none}
-h1{font-weight:300;font-size:30px;letter-spacing:-.02em;margin:26px 0 6px}
-h2{font-weight:400;font-size:17px;margin:34px 0 6px;color:rgba(255,243,226,.95)}
-p,li{margin:8px 0}ul{padding-left:20px}
-.meta{font-size:13px;color:rgba(255,243,226,.5)}
-hr{border:0;border-top:.5px solid rgba(255,243,226,.16);margin:52px 0}
-a{color:rgba(255,243,226,.95);text-underline-offset:3px}
-nav{margin-top:46px;font-size:14px;display:flex;gap:18px;flex-wrap:wrap}</style></head><body><main>
-<a class="brand" href="./">ERAUM</a>
-<h1>Eraum</h1>
-<p>Eraum은 당신의 빛나는 여정입니다. 다가오는 날은 빛을 따라 그날을 향해 가고, 지나온 날은 빛으로 그린 나무가 되어 고요히 서 있습니다.</p>
-<p>Eraum is your luminous journey. The days ahead move toward you along the light, and the days behind you stand quietly as a tree drawn in light.</p>
-<nav><a href="privacy/">개인정보 처리방침 · Privacy</a><a href="support/">지원 · Support</a></nav>
-</main></body></html>
+<html lang="ko" style="--accent:#E3BC84" data-title-en="Eraum">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1011" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<title>Eraum</title>
+<meta name="description" content="Eraum — 당신의 빛나는 여정. Eraum — your luminous journey.">
+<link rel="canonical" href="https://messfilm.github.io/eraum/">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="stylesheet" href="assets/fonts/pretendard/pretendard.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
+</head>
+<body>
+<span id="ko"></span><span id="en"></span>
+<a class="skip" href="#main"><span data-l="ko">본문으로</span><span data-l="en" lang="en">Skip to content</span></a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/icon.png" alt="" width="28" height="28"><span lang="en">Eraum</span></a>
+    <nav class="nav" aria-label="페이지 · Pages">
+      <a href="./" aria-current="page"><span data-l="ko">소개</span><span data-l="en" lang="en">About</span></a>
+      <a href="support/"><span data-l="ko">지원</span><span data-l="en" lang="en">Support</span></a>
+      <a href="privacy/"><span data-l="ko">개인정보</span><span data-l="en" lang="en">Privacy</span></a>
+    </nav>
+    <a class="lang" href="#en" data-set-lang="en" data-l="ko" lang="en" hreflang="en">English</a>
+    <a class="lang" href="#ko" data-set-lang="ko" data-l="en" lang="ko" hreflang="ko">한국어</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-icon"><img src="images/icon.png" alt="" width="112" height="112"></div>
+    <h1 class="app-name" lang="en">Eraum</h1>
+    <p class="tagline" data-l="ko">Eraum은 당신의 빛나는 여정입니다.</p><p class="tagline" data-l="en" lang="en">Eraum is your luminous journey.</p>
+    <a class="store" href="https://apps.apple.com/app/id6838989460">
+      <span data-l="ko"><img class="on-light" src="assets/badges/app-store-black-ko-kr.svg" alt="App Store에서 다운로드하기" width="130" height="40"><img class="on-dark" src="assets/badges/app-store-white-ko-kr.svg" alt="App Store에서 다운로드하기" width="130" height="40"></span>
+      <span data-l="en" lang="en"><img class="on-light" src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store" width="120" height="40"><img class="on-dark" src="assets/badges/app-store-white-en-us.svg" alt="Download on the App Store" width="120" height="40"></span>
+    </a>
+  </section>
+  <div class="wrap">
+    <ul class="shots" aria-label="스크린샷 · Screenshots">
+      <li><img data-l="ko" src="images/shot-ko-1.jpg" alt="지나온 날이 빛이 되는 나무" width="460" height="999" loading="lazy"><img data-l="en" src="images/shot-en-1.jpg" alt="A tree drawn in the light of days past" width="460" height="999" loading="lazy" lang="en"></li>
+      <li><img data-l="ko" src="images/shot-ko-2.jpg" alt="이름과 숫자만 남긴 기념일 목록" width="460" height="999" loading="lazy"><img data-l="en" src="images/shot-en-2.jpg" alt="Anniversary list with names and numbers only" width="460" height="999" loading="lazy" lang="en"></li>
+      <li><img data-l="ko" src="images/shot-ko-3.jpg" alt="다가오는 날을 가까운 순서로" width="460" height="999" loading="lazy"><img data-l="en" src="images/shot-en-3.jpg" alt="Upcoming days, nearest first" width="460" height="999" loading="lazy" lang="en"></li>
+    </ul>
+  </div>
+  <section class="about wrap">
+    <div class="prose" data-l="ko">
+<p>다가오는 날은 빛을 따라 그날을 향해 가고, 지나온 날은 빛으로 그린 나무가 되어 고요히 서 있습니다.</p>
+    </div>
+    <div class="prose" data-l="en" lang="en">
+<p>The days ahead move toward you along the light, and the days behind you stand quietly as a tree drawn in light.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p><span data-l="ko">© 2026 messfilm · 빛을 담은 작은 도구들</span><span data-l="en" lang="en">© 2026 messfilm · Small tools that hold light</span></p>
+    <p class="contact"><span data-l="ko">문의</span><span data-l="en" lang="en">Contact</span> · <a href="mailto:messfilm@gmail.com">messfilm@gmail.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
